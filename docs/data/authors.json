@@ -36,6 +36,24 @@
     "articleCount": 2
   },
   {
+    "authorId": "92aa0f858bae43b266e4",
+    "name": "Nayan",
+    "affiliation": null,
+    "publisherNameBn": "দৈনিক আজাদী",
+    "publisherNameEn": "Dainik Azadi",
+    "role": "AUTHOR",
+    "articleCount": 1
+  },
+  {
+    "authorId": "5b38164fe57ca146f59a",
+    "name": "আইরিন সুলতানা",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 1
+  },
+  {
     "authorId": "882f2f781cf600917d09",
     "name": "আইসিজের রায়ে কূটনীতি বাড়ানোর তাগিদ",
     "affiliation": null,
