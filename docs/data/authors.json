@@ -27,6 +27,15 @@
     "articleCount": 2
   },
   {
+    "authorId": "c582267ae6f6b8e2c9a4",
+    "name": "কল্লোল মোস্তফা",
+    "affiliation": null,
+    "publisherNameBn": "দ্য ডেইলি স্টার (বাংলা)",
+    "publisherNameEn": "The Daily Star Bangla",
+    "role": "AUTHOR",
+    "articleCount": 2
+  },
+  {
     "authorId": "9f3e7c50cbd819125d01",
     "name": "বিধান চন্দ্র পাল",
     "affiliation": null,
@@ -41,6 +50,15 @@
     "affiliation": null,
     "publisherNameBn": "দ্য ডেইলি স্টার (বাংলা)",
     "publisherNameEn": "The Daily Star Bangla",
+    "role": "AUTHOR",
+    "articleCount": 2
+  },
+  {
+    "authorId": "0d65cfbde6523a5c1782",
+    "name": "সাজ্জাদ সাব্বির",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
     "role": "AUTHOR",
     "articleCount": 2
   },
@@ -108,8 +126,8 @@
     "articleCount": 1
   },
   {
-    "authorId": "45600b8172b1c771562d",
-    "name": "এম এম মুসা",
+    "authorId": "e95b6d01bb59a2b4b546",
+    "name": "এম আর খায়রুল উমাম",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
@@ -117,11 +135,11 @@
     "articleCount": 1
   },
   {
-    "authorId": "c582267ae6f6b8e2c9a4",
-    "name": "কল্লোল মোস্তফা",
+    "authorId": "45600b8172b1c771562d",
+    "name": "এম এম মুসা",
     "affiliation": null,
-    "publisherNameBn": "দ্য ডেইলি স্টার (বাংলা)",
-    "publisherNameEn": "The Daily Star Bangla",
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
     "role": "AUTHOR",
     "articleCount": 1
   },
@@ -191,6 +209,15 @@
   {
     "authorId": "c2a42d367bbcba50f782",
     "name": "প্রণব মজুমদার",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 1
+  },
+  {
+    "authorId": "1e3bad49664ab42c8ede",
+    "name": "ফজিলাতুন নেসা শাপলা",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
@@ -272,15 +299,6 @@
   {
     "authorId": "7b2211806d6f22244f31",
     "name": "সাঈদ ইফতেখার আহমেদ",
-    "affiliation": null,
-    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
-    "publisherNameEn": "bdnews24 Bangla",
-    "role": "AUTHOR",
-    "articleCount": 1
-  },
-  {
-    "authorId": "0d65cfbde6523a5c1782",
-    "name": "সাজ্জাদ সাব্বির",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",

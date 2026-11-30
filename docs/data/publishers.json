@@ -82,7 +82,7 @@
     "collectionMethods": [
       "RSS_ATOM"
     ],
-    "collectedCount": 19
+    "collectedCount": 21
   },
   {
     "publisherId": "desh_rupantor",
@@ -125,7 +125,7 @@
       "RSS_ATOM",
       "SECTION_HTML_JSONLD"
     ],
-    "collectedCount": 13
+    "collectedCount": 14
   },
   {
     "publisherId": "daily_star_en",
@@ -167,7 +167,7 @@
     "collectionMethods": [
       "RSS_ATOM"
     ],
-    "collectedCount": 31
+    "collectedCount": 35
   },
   {
     "publisherId": "sarabangla",
@@ -391,7 +391,7 @@
     "collectionMethods": [
       "SECTION_HTML_JSONLD"
     ],
-    "collectedCount": 17
+    "collectedCount": 20
   },
   {
     "publisherId": "kaler_kantho",
