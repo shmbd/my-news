@@ -18,6 +18,15 @@
     "articleCount": 3
   },
   {
+    "authorId": "92aa0f858bae43b266e4",
+    "name": "Nayan",
+    "affiliation": null,
+    "publisherNameBn": "দৈনিক আজাদী",
+    "publisherNameEn": "Dainik Azadi",
+    "role": "AUTHOR",
+    "articleCount": 2
+  },
+  {
     "authorId": "9f3e7c50cbd819125d01",
     "name": "বিধান চন্দ্র পাল",
     "affiliation": null,
@@ -34,15 +43,6 @@
     "publisherNameEn": "The Daily Star Bangla",
     "role": "AUTHOR",
     "articleCount": 2
-  },
-  {
-    "authorId": "92aa0f858bae43b266e4",
-    "name": "Nayan",
-    "affiliation": null,
-    "publisherNameBn": "দৈনিক আজাদী",
-    "publisherNameEn": "Dainik Azadi",
-    "role": "AUTHOR",
-    "articleCount": 1
   },
   {
     "authorId": "5b38164fe57ca146f59a",
