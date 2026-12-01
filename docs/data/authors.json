@@ -9,6 +9,15 @@
     "articleCount": 5
   },
   {
+    "authorId": "92aa0f858bae43b266e4",
+    "name": "Nayan",
+    "affiliation": null,
+    "publisherNameBn": "দৈনিক আজাদী",
+    "publisherNameEn": "Dainik Azadi",
+    "role": "AUTHOR",
+    "articleCount": 3
+  },
+  {
     "authorId": "7a303934b7fafb58a965",
     "name": "তানিম আহমেদ",
     "affiliation": null,
@@ -18,11 +27,11 @@
     "articleCount": 3
   },
   {
-    "authorId": "92aa0f858bae43b266e4",
-    "name": "Nayan",
+    "authorId": "423dd99219d2ec04ed74",
+    "name": "আলমগীর খান",
     "affiliation": null,
-    "publisherNameBn": "দৈনিক আজাদী",
-    "publisherNameEn": "Dainik Azadi",
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
     "role": "AUTHOR",
     "articleCount": 2
   },
@@ -108,15 +117,6 @@
     "articleCount": 1
   },
   {
-    "authorId": "423dd99219d2ec04ed74",
-    "name": "আলমগীর খান",
-    "affiliation": null,
-    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
-    "publisherNameEn": "bdnews24 Bangla",
-    "role": "AUTHOR",
-    "articleCount": 1
-  },
-  {
     "authorId": "6c6fc7c377737e00fbe2",
     "name": "একেএম ইকবাল বাহার ও ড. জেসমিন আক্তার",
     "affiliation": null,
@@ -137,6 +137,15 @@
   {
     "authorId": "45600b8172b1c771562d",
     "name": "এম এম মুসা",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 1
+  },
+  {
+    "authorId": "0fa84df4b17e8986098f",
+    "name": "খায়রুল আনোয়ার",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
@@ -299,6 +308,15 @@
   {
     "authorId": "7b2211806d6f22244f31",
     "name": "সাঈদ ইফতেখার আহমেদ",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 1
+  },
+  {
+    "authorId": "a86beb19df5da4847511",
+    "name": "সালেক খোকন",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
