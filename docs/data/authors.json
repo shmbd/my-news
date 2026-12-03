@@ -15,7 +15,7 @@
     "publisherNameBn": "দৈনিক আজাদী",
     "publisherNameEn": "Dainik Azadi",
     "role": "AUTHOR",
-    "articleCount": 3
+    "articleCount": 4
   },
   {
     "authorId": "7a303934b7fafb58a965",
@@ -65,6 +65,15 @@
   {
     "authorId": "0d65cfbde6523a5c1782",
     "name": "সাজ্জাদ সাব্বির",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 2
+  },
+  {
+    "authorId": "a86beb19df5da4847511",
+    "name": "সালেক খোকন",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
@@ -146,6 +155,15 @@
   {
     "authorId": "0fa84df4b17e8986098f",
     "name": "খায়রুল আনোয়ার",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 1
+  },
+  {
+    "authorId": "5206d440fd353f91323e",
+    "name": "খালিদুর রহমান",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
@@ -317,15 +335,6 @@
   {
     "authorId": "7b2211806d6f22244f31",
     "name": "সাঈদ ইফতেখার আহমেদ",
-    "affiliation": null,
-    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
-    "publisherNameEn": "bdnews24 Bangla",
-    "role": "AUTHOR",
-    "articleCount": 1
-  },
-  {
-    "authorId": "a86beb19df5da4847511",
-    "name": "সালেক খোকন",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
