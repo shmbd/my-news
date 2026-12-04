@@ -153,6 +153,15 @@
     "articleCount": 1
   },
   {
+    "authorId": "64c77e2dc1d99fd33048",
+    "name": "ওবায়দুর মাসুম",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 1
+  },
+  {
     "authorId": "0fa84df4b17e8986098f",
     "name": "খায়রুল আনোয়ার",
     "affiliation": null,
@@ -311,6 +320,15 @@
     "affiliation": null,
     "publisherNameBn": "দ্য ডেইলি স্টার (বাংলা)",
     "publisherNameEn": "The Daily Star Bangla",
+    "role": "AUTHOR",
+    "articleCount": 1
+  },
+  {
+    "authorId": "dc9f5ff370364b10642e",
+    "name": "মোহাম্মদ আশেক কামাল",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
     "role": "AUTHOR",
     "articleCount": 1
   },
