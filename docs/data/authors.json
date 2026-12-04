@@ -18,6 +18,15 @@
     "articleCount": 5
   },
   {
+    "authorId": "a86beb19df5da4847511",
+    "name": "সালেক খোকন",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 4
+  },
+  {
     "authorId": "7a303934b7fafb58a965",
     "name": "তানিম আহমেদ",
     "affiliation": null,
@@ -32,15 +41,6 @@
     "affiliation": null,
     "publisherNameBn": "দ্য ডেইলি স্টার (বাংলা)",
     "publisherNameEn": "The Daily Star Bangla",
-    "role": "AUTHOR",
-    "articleCount": 3
-  },
-  {
-    "authorId": "a86beb19df5da4847511",
-    "name": "সালেক খোকন",
-    "affiliation": null,
-    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
-    "publisherNameEn": "bdnews24 Bangla",
     "role": "AUTHOR",
     "articleCount": 3
   },
