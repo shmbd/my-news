@@ -1,5 +1,14 @@
 [
   {
+    "authorId": "92aa0f858bae43b266e4",
+    "name": "Nayan",
+    "affiliation": null,
+    "publisherNameBn": "দৈনিক আজাদী",
+    "publisherNameEn": "Dainik Azadi",
+    "role": "AUTHOR",
+    "articleCount": 6
+  },
+  {
     "authorId": "35a4afab90c2a0668ce9",
     "name": "Pratik",
     "affiliation": null,
@@ -9,15 +18,6 @@
     "articleCount": 5
   },
   {
-    "authorId": "92aa0f858bae43b266e4",
-    "name": "Nayan",
-    "affiliation": null,
-    "publisherNameBn": "দৈনিক আজাদী",
-    "publisherNameEn": "Dainik Azadi",
-    "role": "AUTHOR",
-    "articleCount": 4
-  },
-  {
     "authorId": "7a303934b7fafb58a965",
     "name": "তানিম আহমেদ",
     "affiliation": null,
@@ -25,6 +25,33 @@
     "publisherNameEn": "The Daily Star Bangla",
     "role": "AUTHOR",
     "articleCount": 3
+  },
+  {
+    "authorId": "7f43e2bc3e32d84bbd0b",
+    "name": "মাহফুজ আনাম",
+    "affiliation": null,
+    "publisherNameBn": "দ্য ডেইলি স্টার (বাংলা)",
+    "publisherNameEn": "The Daily Star Bangla",
+    "role": "AUTHOR",
+    "articleCount": 3
+  },
+  {
+    "authorId": "a86beb19df5da4847511",
+    "name": "সালেক খোকন",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 3
+  },
+  {
+    "authorId": "ab9bf1fb02812ad91b63",
+    "name": "আমীন আল রশীদ",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 2
   },
   {
     "authorId": "423dd99219d2ec04ed74",
@@ -54,26 +81,8 @@
     "articleCount": 2
   },
   {
-    "authorId": "7f43e2bc3e32d84bbd0b",
-    "name": "মাহফুজ আনাম",
-    "affiliation": null,
-    "publisherNameBn": "দ্য ডেইলি স্টার (বাংলা)",
-    "publisherNameEn": "The Daily Star Bangla",
-    "role": "AUTHOR",
-    "articleCount": 2
-  },
-  {
     "authorId": "0d65cfbde6523a5c1782",
     "name": "সাজ্জাদ সাব্বির",
-    "affiliation": null,
-    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
-    "publisherNameEn": "bdnews24 Bangla",
-    "role": "AUTHOR",
-    "articleCount": 2
-  },
-  {
-    "authorId": "a86beb19df5da4847511",
-    "name": "সালেক খোকন",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
@@ -104,15 +113,6 @@
     "affiliation": null,
     "publisherNameBn": "দ্য ডেইলি স্টার (বাংলা)",
     "publisherNameEn": "The Daily Star Bangla",
-    "role": "AUTHOR",
-    "articleCount": 1
-  },
-  {
-    "authorId": "ab9bf1fb02812ad91b63",
-    "name": "আমীন আল রশীদ",
-    "affiliation": null,
-    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
-    "publisherNameEn": "bdnews24 Bangla",
     "role": "AUTHOR",
     "articleCount": 1
   },
@@ -311,6 +311,15 @@
     "affiliation": null,
     "publisherNameBn": "দ্য ডেইলি স্টার (বাংলা)",
     "publisherNameEn": "The Daily Star Bangla",
+    "role": "AUTHOR",
+    "articleCount": 1
+  },
+  {
+    "authorId": "e98bc3899d71d5fb3833",
+    "name": "রহমান লেনিন",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
     "role": "AUTHOR",
     "articleCount": 1
   },

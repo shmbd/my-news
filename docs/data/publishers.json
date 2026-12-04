@@ -82,7 +82,7 @@
     "collectionMethods": [
       "RSS_ATOM"
     ],
-    "collectedCount": 24
+    "collectedCount": 27
   },
   {
     "publisherId": "desh_rupantor",
@@ -125,7 +125,7 @@
       "RSS_ATOM",
       "SECTION_HTML_JSONLD"
     ],
-    "collectedCount": 14
+    "collectedCount": 15
   },
   {
     "publisherId": "daily_star_en",
@@ -167,7 +167,7 @@
     "collectionMethods": [
       "RSS_ATOM"
     ],
-    "collectedCount": 44
+    "collectedCount": 52
   },
   {
     "publisherId": "sarabangla",
@@ -208,7 +208,7 @@
     "collectionMethods": [
       "RSS_ATOM"
     ],
-    "collectedCount": 9
+    "collectedCount": 11
   },
   {
     "publisherId": "dainik_purbokone",
@@ -250,7 +250,7 @@
       "RSS_ATOM",
       "SECTION_HTML_JSONLD"
     ],
-    "collectedCount": 20
+    "collectedCount": 23
   },
   {
     "publisherId": "samakal",
@@ -391,7 +391,7 @@
     "collectionMethods": [
       "SECTION_HTML_JSONLD"
     ],
-    "collectedCount": 26
+    "collectedCount": 29
   },
   {
     "publisherId": "kaler_kantho",

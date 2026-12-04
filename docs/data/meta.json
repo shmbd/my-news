@@ -3,19 +3,19 @@
   "packageId": "bd.nib.amarkhobor",
   "cutoffIsoDate": "2026-11-23",
   "timezone": "Asia/Dhaka",
-  "lastSyncedIsoDhaka": "2026-12-03T08:43:32+06:00",
-  "totalPublishedArticles": 141,
+  "lastSyncedIsoDhaka": "2026-12-04T10:35:59+06:00",
+  "totalPublishedArticles": 161,
   "categoryCounts": {
-    "COLUMN": 9,
+    "COLUMN": 11,
     "EDITORIAL": 7,
-    "OPINION": 125,
+    "OPINION": 143,
     "INTERVIEW": 0
   },
-  "authorCount": 38,
+  "authorCount": 39,
   "syncStats": {
     "sourcesAttempted": 26,
     "sourcesSucceeded": 23,
-    "rejectedPreCutoff": 106,
-    "rejectedNonEditorial": 19
+    "rejectedPreCutoff": 96,
+    "rejectedNonEditorial": 20
   }
 }
