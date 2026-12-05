@@ -6,7 +6,7 @@
     "publisherNameBn": "দৈনিক আজাদী",
     "publisherNameEn": "Dainik Azadi",
     "role": "AUTHOR",
-    "articleCount": 6
+    "articleCount": 7
   },
   {
     "authorId": "35a4afab90c2a0668ce9",
@@ -155,6 +155,15 @@
   {
     "authorId": "64c77e2dc1d99fd33048",
     "name": "ওবায়দুর মাসুম",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 1
+  },
+  {
+    "authorId": "b44cc3e0f4fa5ae5a984",
+    "name": "কামরান রেজা চৌধুরী",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",

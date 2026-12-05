@@ -167,7 +167,7 @@
     "collectionMethods": [
       "RSS_ATOM"
     ],
-    "collectedCount": 54
+    "collectedCount": 57
   },
   {
     "publisherId": "sarabangla",
@@ -208,7 +208,7 @@
     "collectionMethods": [
       "RSS_ATOM"
     ],
-    "collectedCount": 11
+    "collectedCount": 12
   },
   {
     "publisherId": "dainik_purbokone",
@@ -250,7 +250,7 @@
       "RSS_ATOM",
       "SECTION_HTML_JSONLD"
     ],
-    "collectedCount": 23
+    "collectedCount": 24
   },
   {
     "publisherId": "samakal",
@@ -391,7 +391,7 @@
     "collectionMethods": [
       "SECTION_HTML_JSONLD"
     ],
-    "collectedCount": 32
+    "collectedCount": 33
   },
   {
     "publisherId": "kaler_kantho",
