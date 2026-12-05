@@ -24,7 +24,7 @@
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
     "role": "AUTHOR",
-    "articleCount": 4
+    "articleCount": 5
   },
   {
     "authorId": "7a303934b7fafb58a965",
@@ -56,6 +56,15 @@
   {
     "authorId": "423dd99219d2ec04ed74",
     "name": "আলমগীর খান",
+    "affiliation": null,
+    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
+    "publisherNameEn": "bdnews24 Bangla",
+    "role": "AUTHOR",
+    "articleCount": 2
+  },
+  {
+    "authorId": "45600b8172b1c771562d",
+    "name": "এম এম মুসা",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
@@ -137,15 +146,6 @@
   {
     "authorId": "e95b6d01bb59a2b4b546",
     "name": "এম আর খায়রুল উমাম",
-    "affiliation": null,
-    "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
-    "publisherNameEn": "bdnews24 Bangla",
-    "role": "AUTHOR",
-    "articleCount": 1
-  },
-  {
-    "authorId": "45600b8172b1c771562d",
-    "name": "এম এম মুসা",
     "affiliation": null,
     "publisherNameBn": "বিডিনিউজ টোয়েন্টিফোর বাংলা",
     "publisherNameEn": "bdnews24 Bangla",
